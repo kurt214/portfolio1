@@ -1,0 +1,14 @@
+USE portfolio1;
+
+-- Insert sample artworks for the gallery
+INSERT INTO portfolios (user_id, title, description, category, tags, image_url, thumbnail_url, featured, published, views, likes) VALUES
+(2, 'Ethereal Forest Guardian', 'A mystical forest spirit guardian in a magical woodland setting', 'illustration', '["fantasy", "forest", "magical", "nature"]', '/assets/images/artworks/forest-guardian.jpg', '/assets/images/artworks/thumb-forest-guardian.jpg', 1, 1, 156, 42),
+(2, 'Cyberpunk Samurai', 'Futuristic samurai warrior in a neon-lit cyberpunk city', 'character_art', '["cyberpunk", "samurai", "futuristic", "neon"]', '/assets/images/artworks/cyber-samurai.jpg', '/assets/images/artworks/thumb-cyber-samurai.jpg', 1, 1, 234, 67),
+(2, 'Mystic Dragon', 'A majestic dragon soaring through mystical clouds', 'fan_art', '["dragon", "fantasy", "mythical", "epic"]', '/assets/images/artworks/mystic-dragon.jpg', '/assets/images/artworks/thumb-mystic-dragon.jpg', 1, 1, 189, 51),
+(2, 'Chibi Adventure Squad', 'Cute chibi characters on an adventure', 'chibi_art', '["chibi", "cute", "adventure", "characters"]', '/assets/images/artworks/chibi-squad.jpg', '/assets/images/artworks/thumb-chibi-squad.jpg', 1, 1, 98, 28),
+(2, 'Original Character: Luna', 'Original character design - Luna the Moon Witch', 'original_characters', '["original", "character", "witch", "moon"]', '/assets/images/artworks/luna-oc.jpg', '/assets/images/artworks/thumb-luna-oc.jpg', 1, 1, 312, 89),
+(2, 'Enchanted Library', 'A magical library with floating books and mystical glow', 'illustration', '["library", "magical", "books", "enchanted"]', '/assets/images/artworks/enchanted-library.jpg', '/assets/images/artworks/thumb-enchanted-library.jpg', 1, 1, 145, 37),
+(2, 'Steampunk Inventor', 'A steampunk inventor with mechanical creations', 'character_art', '["steampunk", "inventor", "mechanical", "vintage"]', '/assets/images/artworks/steampunk-inventor.jpg', '/assets/images/artworks/thumb-steampunk-inventor.jpg', 1, 1, 167, 44),
+(2, 'Cute Kitten Chibi', 'Adorable chibi kitten character', 'chibi_art', '["chibi", "kitten", "cute", "animal"]', '/assets/images/artworks/kitten-chibi.jpg', '/assets/images/artworks/thumb-kitten-chibi.jpg', 1, 1, 78, 23),
+(2, 'Galactic Empress', 'Sci-fi empress character with galactic themes', 'original_characters', '["sci-fi", "empress", "galactic", "original"]', '/assets/images/artworks/galactic-empress.jpg', '/assets/images/artworks/thumb-galactic-empress.jpg', 1, 1, 203, 56),
+(2, 'Dark Fantasy Castle', 'A dark fantasy castle on a cliff overlooking stormy seas', 'illustration', '["fantasy", "castle", "dark", "storm"]', '/assets/images/artworks/dark-castle.jpg', '/assets/images/artworks/thumb-dark-castle.jpg', 1, 1, 134, 31);

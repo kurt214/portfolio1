@@ -1,0 +1,12 @@
+# Secrets — admin credentials must never be committed
+includes/admin_credentials.json
+
+# User-uploaded content — re-uploaded per environment
+assets/images/artworks/*
+!assets/images/artworks/.gitkeep
+assets/images/avatars/*
+!assets/images/avatars/.gitkeep
+
+# Local IDE/OS noise
+.DS_Store
+Thumbs.db
